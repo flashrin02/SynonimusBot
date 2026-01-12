@@ -1,0 +1,4 @@
+BOT_TOKEN=inserisci_qui_il_token_del_bot
+BOT_USERNAME=inserisci_qui_username_bot
+WORDS_API_KEY=inserisci_qui_la_chiave_wordsapi
+UNSPLASH_ACCESS_KEY=opzionale_chiave_unsplash

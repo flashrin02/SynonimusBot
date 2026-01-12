@@ -1,0 +1,16 @@
+# Configurazioni sensibili
+src/main/resources/config.properties
+
+# IntelliJ
+.idea/
+*.iml
+out/
+target/
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
