@@ -336,3 +336,11 @@ Progetto realizzato per scopo educativo.
 - [WordsAPI](https://www.wordsapi.com/) per l'API del dizionario
 - [Unsplash](https://unsplash.com/) per le immagini
 - [TelegramBots](https://github.com/rubenlagus/TelegramBots) per la libreria Java
+
+
+
+
+![img.png](img.png)
+
+
+![img_1.png](img_1.png)
